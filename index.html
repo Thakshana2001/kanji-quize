@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>漢字クイズ</title>
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--text:#1f2430;--sub:#6b7280;--main:#3b5bdb;--ok:#2b8a3e;--ng:#c92a2a;--line:#e3e6ee}
+@media (prefers-color-scheme:dark){:root{--bg:#14161c;--card:#1e222b;--text:#e8eaf0;--sub:#9aa3b2;--main:#7c93ff;--ok:#69db7c;--ng:#ff8787;--line:#323846}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,"Hiragino Sans","Noto Sans JP",sans-serif}
+main{max-width:640px;margin:0 auto;padding:16px}h1{font-size:1.4rem}h2{font-size:1.1rem;margin:0 0 8px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}
+input,select,button{font:inherit;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--text)}
+button{cursor:pointer;background:var(--main);color:#fff;border:0}button.sub{background:transparent;color:var(--main);border:1px solid var(--main)}button.ng{background:var(--ng)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}.row>input{flex:1;min-width:90px}
+.big{font-size:4rem;text-align:center;margin:8px 0}.msg{text-align:center;font-weight:bold}.ok{color:var(--ok)}.ngc{color:var(--ng)}
+.err{color:var(--ng);margin:4px 0}.note{color:var(--sub);font-size:.85rem}
+li{list-style:none;display:flex;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}ul{padding:0;margin:0}
+.k{font-size:1.6rem;min-width:3.5rem}.info{flex:1}.weak{color:var(--ng);font-size:.8rem}
+</style>
+</head>
+<body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "kanji-quiz",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-11",
+  "assets": {
+    "directory": "./dist/",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "ai": { "binding": "AI" }
+}
